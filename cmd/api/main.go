@@ -17,7 +17,6 @@ func main() {
 	fmt.Printf("Target Amount: Rp%v \n", target)
 	fmt.Printf("Current Savings: Rp%v \n", current)
 
-
 	progress, err := savings.Progress(current, target)
 	if err != nil {
 		log.Fatal(err)

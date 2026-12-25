@@ -25,7 +25,7 @@ func Progress(current, target int64) (float64, error) {
 func Remaining(current, target int64) (int64, error) {
 	validateAmount(current, target)
 
-	return (target-current), nil
+	return (target - current), nil
 }
 
 func IsCompleted(current, target int64) (bool, error) {
@@ -50,5 +50,5 @@ func RequiredMonthly(current, target, targetMonth int64) (int64, error) {
 		log.Fatal(err)
 	}
 
-	return (diff/targetMonth), nil
+	return (diff / targetMonth), nil
 }
